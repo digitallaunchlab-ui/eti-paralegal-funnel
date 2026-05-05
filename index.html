@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Become a Paralegal in Ohio | ETI Technical College</title>
+  <meta name="description" content="Start your legal career with ETI Technical College's paralegal training program. Live online, evening, and hybrid options with AI training through the ETI AI Institute." />
+  <style>
+    :root {
+      --eti-blue: #003a70;
+      --eti-teal: #00a6a6;
+      --dark: #111827;
+      --light: #f8fafc;
+      --gray: #64748b;
+      --white: #ffffff;
+      --gold: #f5b301;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--dark);
+      background: var(--light);
+      line-height: 1.6;
+    }
+    .topbar {
+      background: var(--eti-blue);
+      color: var(--white);
+      text-align: center;
+      padding: 10px 20px;
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .hero {
+      background: linear-gradient(135deg, #003a70 0%, #00599f 55%, #00a6a6 100%);
+      color: var(--white);
+      padding: 70px 20px;
+    }
+    .wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.35);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-weight: 700;
+      margin-bottom: 18px;
+      font-size: 14px;
+    }
+    h1 {
+      font-size: clamp(38px, 6vw, 68px);
+      line-height: 0.98;
+      margin: 0 0 22px;
+      letter-spacing: -1.5px;
+    }
+    .hero p {
+      font-size: 21px;
+      max-width: 680px;
+      margin: 0 0 26px;
+    }
+    .cta-row {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-top: 26px;
+    }
+    .button {
+      display: inline-block;
+      background: var(--gold);
+      color: #111827;
+      text-decoration: none;
+      font-weight: 800;
+      padding: 16px 24px;
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.22);
+    }
+    .button.secondary {
+      background: transparent;
+      color: var(--white);
+      border: 2px solid rgba(255,255,255,0.8);
+      box-shadow: none;
+    }
+    .card {
+      background: var(--white);
+      color: var(--dark);
+      border-radius: 18px;
+      padding: 26px;
+      box-shadow: 0 18px 45px rgba(0,0,0,0.25);
+    }
+    .form-card h2 {
+      margin-top: 0;
+      color: var(--eti-blue);
+      font-size: 26px;
+      line-height: 1.15;
+    }
+    .form-card p { color: var(--gray); margin-bottom: 18px; }
+    .form-note {
+      background: #eef8ff;
+      border-left: 5px solid var(--eti-teal);
+      padding: 14px;
+      border-radius: 8px;
+      font-size: 15px;
+      color: var(--dark) !important;
+    }
+    form label {
+      display: block;
+      font-weight: 700;
+      margin: 14px 0 6px;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #cbd5e1;
+      border-radius: 9px;
+      font-size: 16px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    button {
+      width: 100%;
+      margin-top: 18px;
+      border: none;
+      background: var(--eti-blue);
+      color: var(--white);
+      font-weight: 800;
+      padding: 16px;
+      border-radius: 9px;
+      font-size: 17px;
+      cursor: pointer;
+    }
+    section { padding: 56px 20px; }
+    .section-title {
+      text-align: center;
+      max-width: 820px;
+      margin: 0 auto 34px;
+    }
+    .section-title h2 {
+      font-size: clamp(30px, 4vw, 46px);
+      margin: 0 0 12px;
+      color: var(--eti-blue);
+      line-height: 1.08;
+    }
+    .section-title p { color: var(--gray); font-size: 19px; margin: 0; }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+    .feature {
+      background: var(--white);
+      padding: 24px;
+      border-radius: 15px;
+      box-shadow: 0 8px 24px rgba(15,23,42,0.08);
+      border-top: 5px solid var(--eti-teal);
+    }
+    .feature h3 { margin: 0 0 10px; color: var(--eti-blue); }
+    .feature p { margin: 0; color: var(--gray); }
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+    .dark-block {
+      background: #0f172a;
+      color: var(--white);
+    }
+    .dark-block h2 { color: var(--white); }
+    .dark-block p, .dark-block li { color: #dbeafe; }
+    ul.checks { padding-left: 0; list-style: none; }
+    ul.checks li {
+      margin-bottom: 12px;
+      padding-left: 30px;
+      position: relative;
+      font-size: 18px;
+    }
+    ul.checks li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-weight: 900;
+    }
+    .quote-box {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      padding: 24px;
+      border-radius: 16px;
+      font-size: 21px;
+      font-weight: 700;
+    }
+    .final-cta {
+      background: var(--eti-blue);
+      color: var(--white);
+      text-align: center;
+    }
+    .final-cta h2 { font-size: 42px; margin: 0 0 14px; }
+    .final-cta p { font-size: 20px; margin: 0 auto 24px; max-width: 760px; }
+    footer {
+      background: #020617;
+      color: #cbd5e1;
+      padding: 24px 20px;
+      text-align: center;
+      font-size: 14px;
+    }
+    @media (max-width: 900px) {
+      .hero-grid, .split { grid-template-columns: 1fr; }
+      .features { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 600px) {
+      .features { grid-template-columns: 1fr; }
+      .hero { padding: 48px 18px; }
+      .cta-row .button { width: 100%; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">ETI Technical College | Niles, Ohio | Legal Career Training + AI Skills</div>
+
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="badge">Fast-Launch Enrollment Page</div>
+        <h1>Become a Paralegal in Ohio — With AI Skills Law Firms Are Now Using</h1>
+        <p>Train for a legal career with live online, evening, and hybrid options — plus practical AI training through the ETI AI Institute.</p>
+        <div class="cta-row">
+          <a class="button" href="#lead-form">Get Program Info</a>
+          <a class="button secondary" href="tel:3306529919">Call ETI</a>
+        </div>
+      </div>
+
+      <div class="card form-card" id="lead-form">
+        <h2>Request Program Information</h2>
+        <p>Complete the form and an ETI admissions representative can follow up with program details, schedule options, and next steps.</p>
+        <p class="form-note"><strong>Replace this sample form</strong> with your Google Form embed or connect it to your CRM.</p>
+        <form action="thank-you.html" method="get">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" placeholder="330-000-0000" required />
+
+          <label for="interest">What are you interested in?</label>
+          <select id="interest" name="interest" required>
+            <option value="">Select one</option>
+            <option>Paralegal Program</option>
+            <option>AI Training</option>
+            <option>Both Paralegal + AI Training</option>
+          </select>
+
+          <button type="submit">Send Me Program Info</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <div class="section-title">
+        <h2>Legal Training Built for Today’s Law Office</h2>
+        <p>This page is designed to get interested students to act quickly: read the offer, fill out the form, and speak with admissions.</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <h3>Live Online + Hybrid</h3>
+          <p>Flexible class options for working adults, career changers, and students who need practical scheduling.</p>
+        </div>
+        <div class="feature">
+          <h3>Real Legal Skills</h3>
+          <p>Students practice legal research, drafting, client intake, case organization, and legal office procedures.</p>
+        </div>
+        <div class="feature">
+          <h3>AI-Enhanced Curriculum</h3>
+          <p>AI training through the ETI AI Institute helps students understand tools shaping modern legal work.</p>
+        </div>
+        <div class="feature">
+          <h3>Career Focused</h3>
+          <p>Built for entry-level paralegal, legal assistant, and law office support opportunities.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark-block">
+    <div class="wrap split">
+      <div>
+        <h2>Don’t Just Learn Law. Learn the New Legal Workflow.</h2>
+        <p>Law offices are changing. Legal professionals are expected to be organized, accurate, technology-ready, and able to work with digital tools.</p>
+        <ul class="checks">
+          <li>Legal research support</li>
+          <li>Document drafting and review</li>
+          <li>Case tracking and client communication</li>
+          <li>AI-assisted legal productivity</li>
+        </ul>
+      </div>
+      <div class="quote-box">
+        “The future paralegal is not just a typist or file clerk. The future paralegal is a trained legal professional who understands technology, workflow, and client service.”
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <div>
+        <h2 style="color: var(--eti-blue); font-size: 40px; line-height: 1.1; margin-top: 0;">What Students Can Learn</h2>
+        <ul class="checks" style="color: var(--dark);">
+          <li>How law offices organize cases and client files</li>
+          <li>How to support attorneys with research and drafting</li>
+          <li>How to use technology responsibly in legal work</li>
+          <li>How AI is being used in legal productivity and document workflows</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="font-size: 28px; color: var(--eti-blue); margin-top: 0;">Fast Follow-Up Script</h3>
+        <p><strong>Admissions call opener:</strong></p>
+        <p>“Hi, this is ETI Technical College. I saw you requested information about the paralegal program. What got you interested in legal training?”</p>
+        <p>Then ask about schedule, career goal, and whether they want live online, hybrid, or evening options.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="final-cta">
+    <div class="wrap">
+      <h2>Ready to Start?</h2>
+      <p>Request information today and learn how ETI Technical College can help you train for a legal career with modern AI-supported skills.</p>
+      <a class="button" href="#lead-form">Get Program Info</a>
+    </div>
+  </section>
+
+  <footer>
+    ETI Technical College | Niles, Ohio | Replace phone, address, and compliance language as needed before publishing.<br />
+    Suggested compliance line: Program availability, schedules, and outcomes vary. Contact ETI for current program details.
+  </footer>
+</body>
+</html>
